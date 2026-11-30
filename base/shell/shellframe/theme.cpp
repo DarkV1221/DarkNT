@@ -33,7 +33,7 @@ AccentFromPalette(BOOL dark)
         const BYTE *entry = &palette[(dark ? 1 : 4) * 4];
         return RGB(entry[0], entry[1], entry[2]);
     }
-    return dark ? RGB(0x4C, 0xC2, 0xFF) : RGB(0x00, 0x67, 0xC0);
+    return dark ? RGB(0xFF, 0x55, 0x66) : RGB(0xB8, 0x1F, 0x2E);
 }
 
 Theme::Theme() :
